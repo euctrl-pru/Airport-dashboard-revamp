@@ -865,3 +865,5 @@ purrr::walk(airport_list$AIRPORT, function(airport) {
   )
 
 })
+
+print("Script Ended")
