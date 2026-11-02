@@ -1,1 +1,3 @@
-This repository can be used to store files that are needed to update the new Power BI Airport dashboard. Released in November 2026.
+This repository stores the files required to update the new Power BI Airport Dashboard. 
+
+Power BI Airport Dashboard has been released in November 2026.
