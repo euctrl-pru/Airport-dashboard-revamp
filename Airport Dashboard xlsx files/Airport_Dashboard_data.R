@@ -10,31 +10,6 @@ library(xlsx)
 library(glue)
 library(readxl)
 
-# Should the data be updated? ----
-# Read schedule
-schedule <- read_excel(
-  "C:/Users/ncashman/EUROCONTROL/ECTL - Performance Review Unit - 08 FACT SHEETS AND DASHBOARD/Update dates/Dates to update dashboard.xlsx",
-  sheet = "Sheet1"
-)
-
-# Make sure Excel dates are treated as dates
-schedule <- schedule %>%
-  mutate(date = as.Date(`Dates to update xlsx files`))
-
-today <- Sys.Date()
-
-# Check whether script should run today
-run_today <- any(
-  schedule$date == today,
-  na.rm = TRUE
-)
-
-if (!run_today) {
-  message("Today (", today, ") is not scheduled. Exiting.")
-  quit(save = "no", status = 0)
-}
-
-message("Today (", today, ") is scheduled. Starting script...")
 
 ##loading data ----
 location <- "//ihx-vdm05/LIVE_var_www_performance$/data/download/airport_dashboard/"

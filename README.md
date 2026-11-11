@@ -1,3 +1,9 @@
-This repository stores the files required to update the new Power BI Airport Dashboard. 
+This repository stores the files required to update the new Power BI Airport Dashboard.
 
-Power BI Airport Dashboard has been released in November 2026.
+The Power BI Airport Dashboard was released in December 2026.
+
+**Updating the xlsx files**
+
+If you need to manually update the xlsx files, you can run the Airport Dashboard xlsx files/Airport_dashboard_data.R script.
+
+*Note: Update_Data.R will update the script based on selected update dates.*
